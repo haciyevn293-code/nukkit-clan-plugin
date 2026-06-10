@@ -6,12 +6,12 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.hakiyevn</groupId>
-    <artifactId>klan-plugin</artifactId>
+    <artifactId>clan-plugin</artifactId>
     <version>1.0.0</version>
     <packaging>jar</packaging>
 
-    <name>KlanPlugin</name>
-    <description>Nukkit için profesyonel Klan Sistemi</description>
+    <name>ClanPlugin</name>
+    <description>Professional Clan System for Nukkit</description>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>

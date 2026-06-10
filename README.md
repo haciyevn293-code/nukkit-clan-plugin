@@ -1,144 +1,119 @@
-# Nukkit Klan Plugin (Türkçe)
+# Nukkit Clan Plugin (English)
 
-Nukkit sunucuları için kapsamlı ve profesyonel klan sistemi.
+Professional Clan System for Nukkit servers.
 
-## Özellikler
+## Features
 
-### 🎯 Temel Özellikler
-- **Klan Oluşturma** - Oyuncular kendi klanlarını oluşturabilir
-- **Klan'a Katılma** - İstek sistemi ile klan üyeliği
-- **Klan Sohbeti** - Özel klan mesajları (`/cc` komutu)
-- **Yönetim Sistemi** - Liderler üyeleri çıkarabilir ve ayarları kontrol edebilir
+### 🎯 Main Features
+- **Create Clan** - Players can create their own clans
+- **Join Clan** - Request system to join clans
+- **Clan Chat** - Private clan messages (`/cc` command)
+- **Management System** - Leaders can manage members and clan settings
 
-### 👥 Üye Yönetimi
-- Üye ekleme/çıkarma
-- Rütbe sistemi (Lider, Kat-başı, Üye vb.)
-- Katılma isteği onaylama/reddetme
-- Üye listeleme
+### 👥 Member Management
+- Add/Remove members
+- Rank system (Leader, Member)
+- Accept/Deny join requests
+- Member listing
 
-### 💬 Klan Sohbeti
-Format: `[ONEK] RUTBE NICK: MESAJ`
+### 💬 Clan Chat
+Format: `[PREFIX] RANK NICK: MESSAGE`
 
-Örnek:
+Example:
 ```
-[AXL] Lider Player1: Merhaba klan!
-[AXL] Üye Player2: Selam!
+[AXL] Leader Player1: Hello clan!
+[AXL] Member Player2: Hi!
 ```
 
-## Komutlar
+## Commands
 
-### Ana Komut Kısaltması
-`/clan` veya `/k`
+### Main Command
+`/clan` or `/c`
 
-### Komutlar Listesi
+Opens the clan menu with all options!
 
-| Komut | Kullanım | Açıklama |
-|-------|----------|----------|
-| `/clan olustur` | `/clan olustur <ad> <onek>` | Yeni klan oluştur |
-| `/clan katil` | `/clan katil <klan_adi>` | Klan'a katılma isteği gönder |
-| `/clan istekler` | `/clan istekler` | Bekleme isteklerini listele (Lider) |
-| `/clan ayarlar` | `/clan ayarlar` | Klan bilgilerini göster |
-| `/clan uyeleri` | `/clan uyeleri` | Klan üyelerini listele |
-| `/clan ci` | `/clan ci <oyuncu_adi>` | Üyeyi çıkar (Lider) |
-| `/cc` | `/cc <mesaj>` | Klan sohbeti |
+### Chat Command
+`/cc <message>` - Send clan chat message
 
-## Kullanım Örnekleri
+## UI Menu Options
 
-### Klan Oluşturma
-```
-/clan olustur MyClAN AXL
-```
-✓ Klan başarıyla oluşturuldu!
-- Klan Adı: MyClAN
-- Önek: [AXL]
+### For Players Without a Clan
+- **Create Clan** - Create a new clan
+- **Join Clan** - Request to join a clan
 
-### Klan'a Katılma
-```
-/clan katil MyClAN
-```
-✓ Klan katılma isteği gönderildi!
+### For Clan Members
+- **Clan Info** - View clan information
+- **My Clan** - View your clan details
+- **Members** - List all clan members
+- **Clan Chat** - Information about clan chat
 
-### İstekleri Yönetme (Lider)
-```
-/clan istekler
-```
-Katılma İstekleri:
-- Player2
-- Player3
+### For Clan Leaders (Additional)
+- **Join Requests** - Accept/Deny join requests
+- **Settings** - Manage clan settings
+  - Remove Member
+  - Set Member Rank
 
-### Klan Sohbeti
-```
-/cc Merhaba klanım!
-```
-[AXL] Lider Player1: Merhaba klanım!
-
-## Rütbeler
-
-- **Lider** - Klan sahibi, tam kontrol
-- **Kat-başı** - Yönetici (ileride eklenebilir)
-- **Üye** - Normal klan üyesi
-
-## Dosya Yapısı
+## File Structure
 
 ```
 plugins/
-└── KlanPlugin/
-    └── klanlar.txt
+└── ClanPlugin/
+    └── clans.txt
 ```
 
-`klanlar.txt` Format:
+`clans.txt` Format:
 ```
-KlanAdi|Onek|LiderAdi|Uye1:Rutbe,Uye2:Rutbe,...
+ClanName|Prefix|LeaderName|Player1:Rank,Player2:Rank,...
 ```
 
-## İzinler (Permissions)
+## Permissions
 
 ```yaml
-klan.komut - Klan komutlarını kullan
-klan.olustur - Klan oluştur
-klan.idari - Klan yöneticisinin komutları
+clan.command - Use clan commands
+clan.create - Create a clan
+clan.admin - Clan admin commands
 ```
 
-## Gereksinimler
+## Requirements
 
 - Nukkit Server
 - Java 8+
-- Maven (derleme için)
+- Maven (for building)
 
-## Derleme
+## Build
 
 ```bash
 mvn clean package
 ```
 
-JAR dosyası `target/` klasöründe oluşturulacaktır.
+JAR file will be created in `target/` directory.
 
-## Yükleme
+## Installation
 
-1. JAR dosyasını `plugins/` klasörüne kopyala
-2. Sunucuyu yeniden başlat
-3. Plugin otomatik olarak yüklenecektir
+1. Copy JAR file to `plugins/` directory
+2. Restart the server
+3. Plugin will load automatically
 
-## Planlanan Özellikler
+## Planned Features
 
-- [ ] Klan savaşları sistemi
-- [ ] Klan evleri/bölgeleri
-- [ ] Klan seviyeleri ve ödülleri
-- [ ] Veritabanı desteği (MySQL/SQLite)
-- [ ] Klan logoları ve renklendirme
-- [ ] Klan hazinesi sistemi
-- [ ] Discord entegrasyonu
+- [ ] Clan wars system
+- [ ] Clan territories
+- [ ] Clan levels and rewards
+- [ ] Database support (MySQL/SQLite)
+- [ ] Clan logos and colors
+- [ ] Clan treasury system
+- [ ] Discord integration
 
-## Destek
+## Support
 
-Sorun veya öneriniz için GitHub issues'i kullanınız.
+For issues or suggestions, use GitHub issues.
 
-## Lisans
+## License
 
 MIT License
 
 ---
 
-**Geliştirici**: haciyevn293  
-**Versiyon**: 1.0.0  
-**Son Güncelleme**: 2026
+**Developer**: haciyevn293  
+**Version**: 1.0.0  
+**Last Updated**: 2026
