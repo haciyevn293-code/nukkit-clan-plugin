@@ -1,0 +1,30 @@
+name: KlanPlugin
+version: 1.0.0
+api:
+  - "1.0.0"
+description: "Nukkit için profesyonel Klan Sistemi"
+author: haciyevn293
+main: com.hakiyevn.klan.KlanPlugin
+
+commands:
+  clan:
+    description: "Ana klan komutu"
+    usage: "/clan <oluştur|katıl|istekler|ayarlar>"
+    aliases: [k]
+  
+  cc:
+    description: "Klan sohbeti"
+    usage: "/cc <mesaj>"
+
+permissions:
+  klan.komut:
+    description: "Klan komutlarını kullan"
+    default: true
+  
+  klan.olustur:
+    description: "Klan oluştur"
+    default: true
+  
+  klan.idari:
+    description: "Klan ayarlarına erişim"
+    default: op
